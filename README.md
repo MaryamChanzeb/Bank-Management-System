@@ -19,6 +19,20 @@ This project was developed as a **Data Structures and Algorithms (DSA)** semeste
 
 ---
 
+## 📑 Table of Contents
+
+* [📌 About](#-about)
+* [✨ Features](#-features)
+* [🖥️ Demo](#️-demo)
+* [🛠️ Tech Stack](#️-tech-stack)
+* [📁 Project Structure](#-project-structure)
+* [🚀 Run Locally](#-run-locally)
+* [📚 Concepts Used](#-concepts-used)
+* [🌱 Future Improvements](#-future-improvements)
+* [👤 Author](#-author)
+
+---
+
 # ✨ Features
 
 | Module | Functionality |
@@ -125,7 +139,7 @@ Bank-Management-System/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/YourUsername/Bank-Management-System.git
+git clone https://github.com/MaryamChanzeb/Bank-Management-System.git
 ```
 
 ### Open Project
